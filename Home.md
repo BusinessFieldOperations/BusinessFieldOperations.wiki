@@ -1,3 +1,3 @@
-Welcome to the BusinessFieldOperations wiki!
+BusinessFieldOperations wiki!
 
 [Tables](db-tables.md)
