@@ -1,15 +1,21 @@
-## Pages
+## General
+
+### Naming
+
+## Folder Structure
+
+### Pages
 
 * `login`
 * `Welcome`: Go to page
 * `Dashboard`
 * `Splash`: Sign the terms and conditions, and permissions at first run, then a loading page
 
-## Layouts
+### Layouts
 
 * `Dashboard`: tabs structure
 
-## Component
+### Component
 
 * `ListedTab`: it gets a list from the db it have a title and can have addition and search capabilities
 * `ListedElement` list items
@@ -20,7 +26,7 @@
 ```
 | Icon | 1 row | Action button |
 ```
-## Dialogs
+### Dialogs
 
 * `ClientView`
 * `ClientAdd`
